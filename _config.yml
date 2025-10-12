@@ -1,0 +1,40 @@
+# Site Settings
+title: "George Pricop - Blockchain Developer & AI Specialist"
+description: "Portfolio personal - Dezvoltator blockchain specializat în MultiversX și specialist în automatizare cu AI. Construiesc contracte inteligente și soluții digitale inovatoare."
+author: "George Pricop"
+email: "pricopgeorge@gmail.com"
+url: "https://gzeu.github.io"
+baseurl: ""
+location: "București, România"
+
+# Social Links
+social:
+  github: "Gzeu"
+  email: "pricopgeorge@gmail.com"
+  linkedin: "george-pricop"
+  twitter: "gzeu_dev"
+
+# SEO Settings
+lang: "ro"
+timezone: "Europe/Bucharest"
+
+# GitHub Pages
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Build Settings
+markdown: kramdown
+highlighter: rouge
+incremental: false
+
+# Exclude files from processing
+exclude:
+  - README.md
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+
+# Include files
+include:
+  - _pages
